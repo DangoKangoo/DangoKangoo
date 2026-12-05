@@ -3,7 +3,9 @@
   <img src="assets/header.svg" width="100%" alt="Will O'Driscoll, software engineer. Web, e-commerce and machine learning." />
 </picture>
 
-Hi, I'm Will. I build websites, Shopify stores and machine learning projects for clients across the country, and I'm open to new work. If you have a project or a role in mind, get in touch.
+Hi, I'm Will, a software engineer who builds mobile apps, web apps and the backends behind them. Most recently I built an Android app for a connected medication platform in Kotlin and Jetpack Compose on AWS, set up WiFi provisioning for a Raspberry Pi device, and before that worked on .NET services that handle healthcare data and notifications.
+
+I have a degree in applied IT focused on AI and machine learning, and I like building LLM features that hold up in real use: structured output, validation, and answers tied back to the source. I also design and build websites for small businesses, including an e-commerce store with a live product configurator. I'm open to full-time roles and freelance work, so if you have something in mind, get in touch.
 
 
 <p>
