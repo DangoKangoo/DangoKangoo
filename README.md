@@ -3,9 +3,9 @@
   <img src="assets/header.svg" width="100%" alt="Will O'Driscoll, software engineer. Web, e-commerce and machine learning." />
 </picture>
 
-Hi, I'm Will, a software engineer who builds mobile apps, web apps and the backends behind them. Most recently I built an Android app for a connected medication platform in Kotlin and Jetpack Compose on AWS, set up WiFi provisioning for a Raspberry Pi device, and before that worked on .NET services that handle healthcare data and notifications.
+Hi, I'm Will, a software engineer. I build apps end to end: native Android apps, web apps in React and Next.js, and the APIs and cloud services behind them. I'm happy in the less glamorous parts too, like authentication, apps that keep working when the network doesn't, and getting hardware to talk to the cloud.
 
-I have a degree in applied IT focused on AI and machine learning, and I like building LLM features that hold up in real use: structured output, validation, and answers tied back to the source. I also design and build websites for small businesses, including an e-commerce store with a live product configurator. I'm open to full-time roles and freelance work, so if you have something in mind, get in touch.
+I also build with AI and machine learning, mostly LLM features people can actually rely on, where the output is checked and grounded in real data. And I design and build websites and online stores for small businesses. I'm open to full-time roles and freelance work, so if you have something in mind, get in touch.
 
 
 <p>
