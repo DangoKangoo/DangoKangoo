@@ -7,6 +7,18 @@ Hi, I'm Will, a software engineer. I build apps end to end: native Android apps,
 
 I also build with AI and machine learning, mostly LLM features people can actually rely on, where the output is checked and grounded in real data. And I design and build websites and online stores for small businesses. I'm open to full-time roles and freelance work, so if you have something in mind, get in touch.
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/label-building-light.svg" />
+  <img src="assets/label-building.svg" width="100%" alt="Currently building" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/kaevo-logo-on-light.svg" />
+  <img src="assets/kaevo-logo-on-dark.svg" height="40" alt="Kaevo" />
+</picture>
+
+A training app built for coaches and lifters.
+
 
 <p>
   <a href="https://www.linkedin.com/in/will-odriscoll"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg" /><img src="assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></picture></a>

@@ -16,8 +16,9 @@ ENVELOPE = "M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2
 
 # File suffix -> palette
 THEMES = {
-    "": {"card": "#0d1117", "chip": "#161b22", "border": "#30363d", "text": "#e6edf3", "muted": "#8b949e", "icon": "#3fb950"},
-    "-light": {"card": "#ffffff", "chip": "#f6f8fa", "border": "#d0d7de", "text": "#1f2328", "muted": "#656d76", "icon": "#1a7f37"},
+    # Kaevo palette (Chalk & Cobalt): ink, chalk greys and cobalt accent
+    "": {"card": "#0D0E10", "chip": "#17191C", "border": "#2A2D32", "text": "#F3F4F6", "muted": "#9BA1A9", "icon": "#5B7CFF"},
+    "-light": {"card": "#FFFFFF", "chip": "#EEF0EC", "border": "#DFE2DC", "text": "#0B0C0E", "muted": "#5D636B", "icon": "#2448E8"},
 }
 
 BUTTONS = [
