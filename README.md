@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header.svg" width="100%" alt="Will O'Driscoll, software engineer. Web, e-commerce and machine learning." />
+  <img src="assets/header.svg" width="100%" alt="Will O'Driscoll, software engineer. System architecture and design." />
 </picture>
 
 Hi, I'm Will, a software engineer. I build apps end to end: native Android apps, web apps in React and Next.js, and the APIs and cloud services behind them. I'm happy in the less glamorous parts too, like authentication, apps that keep working when the network doesn't, and getting hardware to talk to the cloud.
